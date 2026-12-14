@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dilshad Khan — DevOps Engineer, AWS Solutions Architect and Cloud & Generative AI enthusiast based in Mumbai, India.">
+    <meta name="theme-color" content="#000000">
+    <meta property="og:title" content="Dilshad Khan | DevOps & Cloud Engineer">
+    <meta property="og:description" content="Explore my experience, technical skills, certifications and software projects.">
+    <title>Dilshad Khan | DevOps Engineer & Cloud Enthusiast</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/c4254e24a8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <!-- Keep your existing logo at images/logo.png -->
+            <a href="#header" aria-label="Go to home"><img src="images/logo.png" class="logo" alt="Dilshad Khan logo"></a>
+            <ul id="sidemenu">
+                <li><a href="#header" onclick="closemenu()">Home</a></li>
+                <li><a href="#about" onclick="closemenu()">About</a></li>
+                <li><a href="#services" onclick="closemenu()">Expertise</a></li>
+                <li><a href="#portfolio" onclick="closemenu()">Projects</a></li>
+                <li><a href="#contact" onclick="closemenu()">Contact</a></li>
+                <i class="fa fa-times" onclick="closemenu()" aria-label="Close menu"></i>
+            </ul>
+            <i class="fa fa-bars" onclick="openmenu()" aria-label="Open menu"></i>
+        </nav>
+
+        <div class="header-text">
+            <p>DevOps Engineer | AWS Solutions Architect</p>
+            <h1>Hi, I'm <span>Dilshad Khan</span><br>From Mumbai, India.</h1>
+            <p class="hero-description">Cloud technology, automation and software engineering.</p>
+            <a href="#portfolio" class="btn btn2 hero-btn">Explore My Work</a>
+        </div>
+    </div>
+</div>
+
+<!-------------about----------------->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <!-- Keep your existing profile photo at images/user.png -->
+                <img src="images/user1.png" alt="Portrait of Dilshad Khan">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I am a technology professional focused on cloud computing, DevOps and software engineering. I enjoy understanding how systems work, solving technical problems and building reliable solutions through automation and continuous learning.</p>
+                <br>
+                <p>Currently, I work at Wipro as a DevOps Engineer. My learning and hands-on interests span AWS cloud services, infrastructure, Linux, containers, monitoring and application development. I am also exploring Generative AI and the ways it can support practical engineering workflows.</p>
+                 <br>
+                <p>I enjoy working with modern technologies, experimenting with new tools and turning ideas into practical solutions. My interests also include cloud architecture, infrastructure optimization, application security and scalable system design.</p>
+                <br>
+                <p>I believe in continuous improvement, sharing knowledge and staying curious about emerging technologies. My goal is to keep growing as an engineer while contributing to meaningful projects that solve real-world problems.</p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills', this)">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience', this)">Experience</p>
+                    <p class="tab-links" onclick="opentab('certifications', this)">Certifications</p>
+                    <p class="tab-links" onclick="opentab('education', this)">Education</p>
+                </div>
+
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Cloud Platforms</span><br>AWS, Microsoft Azure and Google Cloud</li>
+                        <li><span>AWS Services</span><br>EC2, VPC, IAM, S3, CloudWatch, Route 53, Lambda, Load Balancing and Auto Scaling</li>
+                        <li><span>DevOps & Infrastructure</span><br>Linux, Git, GitHub, Docker, CI/CD concepts, Terraform and CloudFormation</li>
+                        <li><span>Containers & Orchestration</span><br>Docker, Amazon ECS and Amazon EKS</li>
+                        <li><span>Programming & Development</span><br>Python, Java, C++, C#, JavaScript, HTML and CSS</li>
+                        <li><span>Application & Data Technologies</span><br>Flask and MongoDB</li>
+                    </ul>
+                </div>
+
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>Current</span><br><strong>Wipro — DevOps Engineer (Scholar Trainee)</strong><br>Working in a technology environment with a focus on DevOps, cloud engineering and infrastructure operations.</li>
+                    </ul>
+                </div>
+
+                <div class="tab-contents" id="certifications">
+                    <ul>
+                        <li><span>Cloud & Technology Certifications</span><br>Google Cloud, Microsoft Azure and AWS certifications.</li>
+                        <li><span>Artificial Intelligence</span><br>AI and Microsoft Generative AI Essentials learning/certification.</li>
+                    </ul>
+                    <p class="small-note">Add the exact certification names and credential links here when you are ready. This section intentionally avoids inventing certificate titles.</p>
+                </div>
+
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>Education</span><br>Jai Hind College, Mumbai</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-----------Expertise------------->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">Areas of Expertise</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa fa-cloud" aria-hidden="true"></i>
+                <h2>Cloud Engineering</h2>
+                <p>Building and managing scalable cloud infrastructure using AWS, Azure and Google Cloud.</p>
+            </div>
+
+            <div>
+                <i class="fa fa-gears" aria-hidden="true"></i>
+                <h2>DevOps Engineering</h2>
+                <p>Automating workflows, managing infrastructure and streamlining software deployments.</p>
+            </div>
+            <div>
+                <i class="fa fa-brain" aria-hidden="true"></i>
+                <h2>Generative AI & Emerging Tech</h2>
+                <p>Exploring AI-powered solutions, intelligent automation and emerging technologies.</p>
+            </div>
+            <div>
+                <i class="fa fa-code" aria-hidden="true"></i>
+                <h2>Software Development</h2>
+                <p>Developing applications and web solutions using modern programming technologies.</p>
+            </div>
+
+            <div>
+                <i class="fa fa-object-group" aria-hidden="true"></i>
+                <h2>UI/UX & Web Design</h2>
+                <p>Designing intuitive, responsive and visually engaging digital experiences.</p>
+            </div>
+
+            <div>
+                <i class="fa fa-paint-brush" aria-hidden="true"></i>
+                <h2>Graphic Design & Branding</h2>
+                <p>Creating creative visuals, digital graphics and consistent brand identities.</p>
+            </div>
+
+            <div>
+                <i class="fa fa-mobile-alt" aria-hidden="true"></i>
+                <h2>Mobile & App Development</h2>
+                <p>Building user-friendly mobile applications with modern technologies.</p>
+            </div>
+
+            <div>
+                <i class="fa fa-bullhorn" aria-hidden="true"></i>
+                <h2>Social Media & Digital Marketing</h2>
+                <p>Creating content strategies and growing digital presence across social platforms.</p>
+            </div>
+
+            
+
+        </div>
+    </div>
+</div>
+
+<!------------portfolio------------>
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">Featured Projects</h1>
+        <p class="section-intro">A selection of software and technology work. Explore the project repositories for implementation details and updates.</p>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/01-netproof.png" alt="NetProof internet diagnostics application">
+                <div class="layer">
+                    <h3>NetProof</h3>
+                    <p>Android application for internet speed testing, connection diagnostics and network monitoring.</p></br></br>
+                    <a href="https://github.com/dilshadkhann" target="_blank" rel="noopener noreferrer" aria-label="View NetProof on GitHub"></br></br></br></br>
+                        →<i class="fa fa-external-link"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 2. AWS Cloud Architecture -->
+            <div class="work">
+                <img src="images/02-aws-cloud-architecture.png" alt="AWS cloud architecture">
+                <div class="layer">
+                    <h3>AWS Cloud Architecture</h3>
+                    <p>Working with AWS services, cloud infrastructure, IAM, EC2, VPC, S3 and scalable solutions.</p></br></br>
+                    <a href="https://github.com/dilshadkhann" target="_blank" rel="noopener noreferrer" aria-label="Explore AWS projects on GitHub"></br></br></br></br>
+                        →
+                        <i class="fa fa-external-link"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3. DevOps & Automation -->
+            <div class="work">
+                <img src="images/03-devops-automation.png" alt="DevOps automation and infrastructure">
+                <div class="layer">
+                    <h3>DevOps & Automation</h3>
+                    <p>Exploring Docker, Linux, Git, CI/CD, infrastructure automation and monitoring tools.</p></br></br>
+                    <a href="https://github.com/dilshadkhann" target="_blank" rel="noopener noreferrer" aria-label="Explore DevOps projects on GitHub"></br></br></br></br>
+                        →
+                        <i class="fa fa-external-link"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 4. Software Development -->
+            <div class="work">
+                <img src="images/04-software-development.png" alt="Software development projects">
+                <div class="layer">
+                    <h3>Software Development</h3>
+                    <p>Building applications and solutions using Python, Java, C++, C# and modern technologies.</p></br></br>
+                    <a href="https://github.com/dilshadkhann" target="_blank" rel="noopener noreferrer" aria-label="Explore software projects on GitHub"></br></br></br></br>
+                        →
+                        <i class="fa fa-external-link"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 5. Generative AI -->
+            <div class="work">
+                <img src="images/05-generative-ai.png" alt="Generative AI and intelligent applications">
+                <div class="layer">
+                    <h3>Generative AI & Automation</h3>
+                    <p>Exploring generative AI, intelligent applications, AI-assisted workflows and automation.</p></br></br>
+                    <a href="https://github.com/dilshadkhann" target="_blank" rel="noopener noreferrer" aria-label="Explore AI projects on GitHub"></br></br></br></br>
+                        →
+                        <i class="fa fa-external-link"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 6. Web Development -->
+            <div class="work">
+                <img src="images/06-web-development-design.png" alt="Web development projects">
+                <div class="layer">
+                    <h3>Web Development</h3>
+                    <p>Creating responsive websites with HTML, CSS, JavaScript and backend technologies.</p></br></br>
+                    <a href="https://github.com/dilshadkhann" target="_blank" rel="noopener noreferrer" aria-label="Explore web projects on GitHub"></br></br></br></br>
+                        →
+                        <i class="fa fa-external-link"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 7. Networking & Cybersecurity -->
+            <div class="work">
+                <img src="images/07-networking-security.png" alt="Networking and cybersecurity">
+                <div class="layer">
+                    <h3>Networking & Security</h3>
+                    <p>Exploring network diagnostics, connectivity, troubleshooting and infrastructure security.</p></br></br>
+                    <a href="https://github.com/dilshadkhann" target="_blank" rel="noopener noreferrer" aria-label="Explore networking projects on GitHub"></br></br></br></br>
+                        →
+                        <i class="fa fa-external-link"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 8. UI/UX & Digital Design -->
+            <div class="work">
+                <img src="images/08-ui-ux-design.png" alt="UI UX and digital design">
+                <div class="layer">
+                    <h3>UI/UX & Digital Design</h3>
+                    <p>Designing intuitive interfaces, engaging user experiences and creative digital visuals.</p></br></br>
+                    <a href="https://github.com/dilshadkhann" target="_blank" rel="noopener noreferrer" aria-label="Explore design work"></br></br></br></br>
+                        →
+                        <i class="fa fa-external-link"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <a href="https://github.com/dilshadkhann" target="_blank" rel="noopener noreferrer" class="btn">Visit My GitHub</a>
+    </div>
+</div>
+
+<!-------------Contact -------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa fa-paper-plane"></i>Email: Add your professional email</p>
+                <p><i class="fa fa-map-marker-alt"></i>Mumbai, India</p>
+                <div class="social-icon">
+                    <!-- Replace the LinkedIn URL with your exact profile URL -->
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/dilshadkhann" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+                <!-- Keep your existing resume at this path. If its filename differs, update the href. -->
+                <a href="images/Dilshad Naushad Khan-Resume.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <!-- Static HTML cannot deliver messages by itself. This opens the visitor's email app. -->
+                <form id="contact-form">
+                    <input type="text" id="visitor-name" name="name" placeholder="Your Name" required>
+                    <input type="email" id="visitor-email" name="email" placeholder="Your Email" required>
+                    <textarea id="visitor-message" name="message" rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn2">Send Message</button>
+                </form>
+          </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright <i class="fa fa-copyright"></i> 2026 Dilshad Khan. Made with <i class="fa fa-heart"></i> by Dilshad Khan.</p>
+    </div>
+</div>
+
+<script>
+    function opentab(tabname, clickedTab) {
+        const tablinks = document.getElementsByClassName("tab-links");
+        const tabcontents = document.getElementsByClassName("tab-contents");
+
+        for (const tablink of tablinks) tablink.classList.remove("active-link");
+        for (const tabcontent of tabcontents) tabcontent.classList.remove("active-tab");
+
+        clickedTab.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+    const sidemenu = document.getElementById("sidemenu");
+
+    function openmenu() {
+        sidemenu.style.right = "0";
+    }
+
+    function closemenu() {
+        sidemenu.style.right = "-200px";
+    }
+
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        // TODO: Replace with your real email address before publishing.
+        const recipientEmail = "YOUR_EMAIL@example.com";
+
+        if (recipientEmail === "YOUR_EMAIL@example.com") {
+            alert("Please add your professional email address in the contact-form script before using this feature.");
+            return;
+        }
+
+        const name = document.getElementById("visitor-name").value.trim();
+        const sender = document.getElementById("visitor-email").value.trim();
+        const message = document.getElementById("visitor-message").value.trim();
+        const subject = encodeURIComponent("Portfolio enquiry from " + name);
+        const body = encodeURIComponent("Name: " + name + "\nEmail: " + sender + "\n\n" + message);
+
+        window.location.href = "mailto:" + recipientEmail + "?subject=" + subject + "&body=" + body;
+    });
+</script>
+</body>
+</html>
